@@ -223,7 +223,7 @@ body{margin:0;background:#f2f6f9;color:#091622;font-family:Inter,Arial,sans-seri
 <div class="drl-frame" id="drl-frame">
 <button class="drl-brand-button" id="drl-print-from-frame" title="Print all academic lessons with the selected frame and logo" type="button">
 <span aria-label="Default chapter identification" class="drl-mark" id="drl-mark">MM</span>
-<span class="drl-title-block"><strong>Marketing Management II · Nebrija</strong><small>Master in Management · 2026–27 · Select to print all lessons</small></span>
+<span class="drl-title-block"><strong>Marketing Management II </strong><small>Master in Management · 2026–27 · Select to print all lessons</small></span>
 </button>
 <div class="drl-tools-area">
 <div aria-label="Personalise academic frame" class="drl-controls" id="drl-controls">
@@ -434,7 +434,7 @@ const modules=[{"title": "From conversion to customer development", "objective":
       const header=document.createElement('div');header.className='drl-print-header';
       if(logoDataURL){const img=document.createElement('img');img.className='drl-print-logo';img.alt='Personalised classroom logo';img.src=logoDataURL;header.append(img)}
       else{const mark=document.createElement('div');mark.className='drl-print-mark';mark.textContent='MM';header.append(mark)}
-      const title=document.createElement('div');const p1=document.createElement('p');p1.className='drl-print-small';p1.textContent='Nebrija Business & Technology School · Master in Management';const h=document.createElement('h1');h.textContent='Marketing Management II · Learning Centre';const p2=document.createElement('p');p2.className='drl-print-small';p2.textContent='Academic learning handout · PhD Jorge Lucio';title.append(p1,h,p2);header.append(title);paper.append(header);
+      const title=document.createElement('div');const p1=document.createElement('p');p1.className='drl-print-small';p1.textContent='Business & Technology Management';const h=document.createElement('h1');h.textContent='Marketing Management II · Learning Centre';const p2=document.createElement('p');p2.className='drl-print-small';p2.textContent='Academic learning handout · PhD Jorge Lucio';title.append(p1,h,p2);header.append(title);paper.append(header);
       modules.forEach((m,i)=>{
         const block=document.createElement('section');block.className='drl-print-module'+(i===0?' first':'');
         const h2=document.createElement('h2');h2.textContent=`${String(i+1).padStart(2,'0')} · ${m.title}`;block.append(h2);
